@@ -2,7 +2,7 @@
 
 Build your own secret language, then chat in it over *any* app (WhatsApp, Facebook, Telegram, SMS…). Encode a message, paste the result into the chat, and your contact decodes it with the same language.
 
-**Live demo:** _add your GitHub Pages link here_
+**Live demo:** https://princerams55.github.io/cyberxcypher/
 
 ## How it works
 
