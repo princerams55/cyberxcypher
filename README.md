@@ -1,4 +1,6 @@
 <img width="128" height="128" alt="app_logo" src="https://github.com/user-attachments/assets/d9ff1dca-ec58-422d-be95-b52191cd4bf9" />
+
+
  CyberXCypher
 
 Build your own secret language, then chat in it over *any* app (WhatsApp, Facebook, Telegram, SMS…). Encode a message, paste the result into the chat, and your contact decodes it with the same language.
